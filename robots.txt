@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://dr-purab-sinha-physio.vercel.app/sitemap.xml

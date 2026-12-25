@@ -1,0 +1,10 @@
+{
+  "name": "dr-purab-sinha-physiotherapist",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SEO-upgraded pre-rendered multi-page Home Visit Physiotherapy website & WhatsApp booking portal for Dr. Purab Sinha (BPT) in Patna & Danapur.",
+  "engines": {
+    "node": ">=18.x"
+  }
+}

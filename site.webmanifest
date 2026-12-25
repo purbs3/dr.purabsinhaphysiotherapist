@@ -1,0 +1,21 @@
+{
+  "name": "Dr. Purab Sinha \u2013 Physiotherapist",
+  "short_name": "Dr. Purab Physio",
+  "description": "Home Visit Physiotherapy in Patna & Danapur \u2014 Book on WhatsApp or call 076448 65116.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#120e33",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png"
+    }
+  ]
+}
