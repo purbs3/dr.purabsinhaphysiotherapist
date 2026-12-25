@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "dataSource": "seed",
+    "lastSynced": "2026-12-26T00:19:00+05:30",
+    "placeId": "ChIJIRFFnoEyPyQR__6F1YbJvK0",
+    "cid": "12519102645128265471",
+    "siteUrl": "https://dr-purab-sinha-physio.vercel.app",
+    "version": "2.0-seo"
+  },
+  "business": {
+    "name": "Dr. Purab Sinha – Physiotherapist",
+    "shortName": "Dr. Purab Sinha",
+    "qualification": "BPT (Bachelor of Physiotherapy)",
+    "category": "Physiotherapist",
+    "subCategory": "Home Visit Physiotherapy • Orthopedic, Neuro & Sports Rehab",
+    "tagline": "Personalized Assessment. Evidence-Based Rehabilitation at Home.",
+    "phoneDisplay": "076448 65116",
+    "phoneTel": "+917644865116",
+    "whatsappNumber": "917644865116",
+    "email": "purabsinha1@gmail.com",
+    "mapsUri": "https://maps.google.com/maps?cid=12519102645128265471",
+    "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJIRFFnoEyPyQR__6F1YbJvK0",
+    "directionsUri": "https://www.google.com/maps/search/?api=1&query=Dr.+Purab+Sinha+Physiotherapist+Patna+Bihar&query_place_id=ChIJIRFFnoEyPyQR__6F1YbJvK0",
+    "serviceTypeNote": "Home Visit Physiotherapy Service (Patna & Danapur — No Walk-In Clinic Address Listed)",
+    "openingDate": "2026-12-03",
+    "hoursSummary": "Monday–Saturday: 9AM–8PM, Sunday: Closed",
+    "hours": [
+      {
+        "day": "Monday",
+        "time": "9:00 AM – 8:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "9:00 AM – 8:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "9:00 AM – 8:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Thursday",
+        "time": "9:00 AM – 8:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Friday",
+        "time": "9:00 AM – 8:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM – 8:00 PM",
+        "closed": false
+      },
+      {
+        "day": "Sunday",
+        "time": "Closed",
+        "closed": true
+      }
+    ],
+    "rating": 5.0,
+    "reviewCount": 1,
+    "attributes": [
+      "Appointment required",
+      "UPI / Google Pay accepted",
+      "Digital & cash payments accepted",
+      "One-on-one home visit assessment"
+    ],
+    "description": "Dr. Purab Sinha (BPT) provides evidence-based home visit physiotherapy in Patna, Bihar. Every session starts with a detailed assessment and personalized exercise therapy for orthopedic, neurological, sports injury, and geriatric rehabilitation. Treatments cover lower back pain, slip disc, sciatica, cervical neck pain, knee pain, arthritis, frozen shoulder, plantar fasciitis, stroke rehab, pelvic floor therapy, and post-surgical recovery (TKR, ACL, fracture). Serving Digha, Danapur, Rajeev Nagar, Nasriganj, Mithila Colony, Shahpur, Dhanaut, Ashopur, Mustafapur, Jamsaut, Boring Road, Patliputra, Gola Road, Raja Bazar, Gandhi Maidan, and Kankarbagh. Call today to book a home physiotherapy assessment.",
+    "serviceAreas": [
+      "Digha",
+      "Danapur",
+      "Rajeev Nagar",
+      "Nasriganj",
+      "Mithila Colony",
+      "Shahpur",
+      "Dhanaut",
+      "Ashopur",
+      "Mustafapur",
+      "Jamsaut",
+      "Boring Road",
+      "Patliputra",
+      "Gola Road",
+      "Raja Bazar",
+      "Gandhi Maidan",
+      "Kankarbagh"
+    ],
+    "defaultWhatsappMessage": "Namaste Dr. Purab Sinha ji, mujhe Patna/Danapur mein ghar par physiotherapy session book karna hai.\n\nNaam: \nArea: \nProblem / Dard: \nPreferred Time: "
+  },
+  "gallery": [
+    {
+      "id": "profile-portrait",
+      "url": "https://lh3.googleusercontent.com/a-/ALV-UjWc-zeGSKkHZj7dDouX2vOLrhoTRAwoGVFKCyI6U8cU3M-u1-o",
+      "caption": "Dr. Purab Sinha (BPT) – Home Visit Physiotherapist, Patna",
+      "category": "Profile"
+    },
+    {
+      "id": "post-surgery-care",
+      "url": "https://lh3.googleusercontent.com/p/AF1QipP32U-DdqawEKFPd-lufd-2mLq6nuV72ULucG2u",
+      "caption": "Post-Surgery & Senior Care – Safe Recovery at Home",
+      "category": "Home Rehab"
+    },
+    {
+      "id": "neck-shoulder-care",
+      "url": "https://lh3.googleusercontent.com/p/AF1QipPBbv0AHo30RnOsejEqW9t1Os4TR2gNXMa7Oa2q",
+      "caption": "Neck, Cervical & Frozen Shoulder Physiotherapy at Home",
+      "category": "Clinical Care"
+    },
+    {
+      "id": "home-visit-banner",
+      "url": "https://lh3.googleusercontent.com/p/AF1QipM2bdtBOSY-0M7KRlDbHZ6D6xO_TQIspTRSdcZe",
+      "caption": "Home Visit Physiotherapy in Patna & Danapur",
+      "category": "Services"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rekha-kumari-2026-12-18",
+      "author": "Rekha Kumari",
+      "rating": 5,
+      "date": "2026-12-18",
+      "displayDate": "December 18, 2026",
+      "text": "Dr. Purab is Good physiotherapist and having really great hands on skill.",
+      "reply": "Thank you so much, Rekha Ma'am, for your kind words and valuable encouragement. Your appreciation of my hands-on physiotherapy skills means a lot to me. I remain committed to continuous professional learning, evidence-based physiotherapy and personalized rehabilitation care in Patna.",
+      "reviewUrl": "https://business.google.com/n/5894943743036175915/reviews/Ci9DQUlRQUNvZENodHljRjlvT21sc1VXUnhSbXRHTUZocFNHVlVORmxJZGtwMWVYYxAB"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-neck-shoulder-dec26",
+      "type": "STANDARD",
+      "date": "2026-12-26T04:30:00Z",
+      "displayDate": "December 26, 2026",
+      "title": "Stiff neck, tight shoulders, or frozen shoulder slowing you down this winter?",
+      "summary": "Long hours at a desk or looking down at screens can trigger cervical pain, headaches, and restricted shoulder movement. Addressing posture and muscle imbalance early helps prevent chronic flare-ups.\n\nHome visit physiotherapy is available across Digha, Danapur, Rajeev Nagar, Nasriganj, Mithila Colony, Shahpur, Dhanaut, Ashopur, Mustafapur, Jamsaut, Boring Road, Patliputra, Gola Road, Raja Bazar, Gandhi Maidan, Kankarbagh, and nearby Patna areas.\n\nReminder: First-time patients who book a paid home physiotherapy session before December 31 receive a complimentary Digital Recovery Kit, including a personalized home exercise guide, a 7-day pain and mobility tracker, and posture guidance.\n\nTap Book to message on WhatsApp to book your home assessment before the year ends.",
+      "image": "https://lh3.googleusercontent.com/p/AF1QipPBbv0AHo30RnOsejEqW9t1Os4TR2gNXMa7Oa2q",
+      "ctaLabel": "Book on WhatsApp",
+      "badge": "Winter Care",
+      "searchUrl": "https://local.google.com/place?id=12519102645128265471&use=posts&lpsid=CAIQACoeChxtc3BfaDoybDI0MGFIeU5QdlBXeUxTYmRjRGdR",
+      "whatsappText": "Namaste Dr. Purab Sinha ji, mujhe neck/shoulder/frozen shoulder physiotherapy ke liye home visit book karna hai.\n\nNaam: \nArea: \nProblem: \nPreferred Time: "
+    },
+    {
+      "id": "post-surgery-senior-dec24",
+      "type": "STANDARD",
+      "date": "2026-12-24T04:30:00Z",
+      "displayDate": "December 24, 2026",
+      "title": "Recovering after surgery or supporting an elderly parent's mobility at home?",
+      "summary": "Traveling to a clinic after a total knee replacement, ACL surgery, fracture, or stroke can be exhausting and risky—especially during winter. Bringing structured physiotherapy home allows recovery to happen in the exact environment where daily walking, sitting, and stair use take place.\n\nWe offer individualized geriatric physiotherapy, gait training, fall prevention, and post-operative rehabilitation across Digha, Danapur, Rajeev Nagar, Nasriganj, Mithila Colony, Shahpur, Dhanaut, Ashopur, Mustafapur, Jamsaut, Boring Road, Patliputra, Gola Road, Raja Bazar, Gandhi Maidan, Kankarbagh, and nearby Patna areas.\n\nTap Book to message on WhatsApp to discuss a personalized home rehabilitation plan.",
+      "image": "https://lh3.googleusercontent.com/p/AF1QipP32U-DdqawEKFPd-lufd-2mLq6nuV72ULucG2u",
+      "ctaLabel": "Book on WhatsApp",
+      "badge": "Post-Surgery & Senior Care",
+      "searchUrl": "https://local.google.com/place?id=12519102645128265471&use=posts&lpsid=CAIQACoeChxtc3BfaDpHNUg1ZGhWUEIzcnVqWW1vNGh5MlNB",
+      "whatsappText": "Namaste Dr. Purab Sinha ji, mujhe post-surgery / elderly home physiotherapy plan discuss karna hai.\n\nPatient Name: \nAge: \nArea: \nSurgery / Problem: \nPreferred Time: "
+    },
+    {
+      "id": "post-knee-stiffness-dec19",
+      "type": "STANDARD",
+      "date": "2026-12-19T13:55:34Z",
+      "displayDate": "December 19, 2026",
+      "title": "Winter knee stiffness making stairs and morning walks painful?",
+      "summary": "Cold weather often makes knee arthritis and joint stiffness feel worse, especially first thing in the morning. Staying completely inactive can weaken the muscles supporting your knee and increase discomfort over time.\n\nWith home visit physiotherapy in Patna, you don't have to travel in the cold for relief. Every session starts with a detailed joint and movement assessment, followed by safe, personalized strengthening and mobility exercises tailored to your pain level.\n\nHome appointments are available across Digha, Rajeev Nagar, Danapur, and nearby areas. Tap below to book your home physiotherapy assessment.",
+      "image": "",
+      "ctaLabel": "Book Knee Assessment",
+      "badge": "Knee & Arthritis",
+      "searchUrl": "https://local.google.com/place?id=12519102645128265471&use=posts&lpsid=CAIQACoeChxtc3BfaDpOOXZjamtDR29rRVJUallfUUlya1B3",
+      "whatsappText": "Hello Dr. Purab Sinha, I would like to book a Home Visit Physiotherapy session in Patna for knee pain/stiffness.\n\nPatient Name: \nArea / Locality: \nMain Pain / Condition: \nPreferred Time: "
+    },
+    {
+      "id": "post-offer-physiocare-dec18",
+      "type": "OFFER",
+      "date": "2026-12-17T21:15:42Z",
+      "displayDate": "December 18 – 31, 2026",
+      "title": "Home Physiotherapy in Patna – Free Recovery Kit",
+      "summary": "Looking for home visit physiotherapy in Patna, Bihar?\n\nBook your first paid physiotherapy session with Dr. Purab Sinha, Physiotherapist, and receive a complimentary digital recovery kit.\n\nComplimentary Benefits:\n• Personalized Home Exercise Guide\n• 7-Day Pain & Mobility Tracker\n• Posture and Ergonomic Guidance\n• One WhatsApp Follow-up\n\nPhysiotherapy services for lower back pain, cervical pain, knee pain, sciatica, frozen shoulder, sports injuries and post-operative rehabilitation.\n\nHome visits available in Digha, Danapur, Nasriganj, Shahpur, Dhanaut, Jamsaut, Ashopur, Mustafapur, Mithila Colony and Rajeev Nagar.\n\nRegular physiotherapy charges apply.",
+      "image": "",
+      "ctaLabel": "Claim Offer on WhatsApp",
+      "badge": "Offer • Valid till Dec 31",
+      "couponCode": "PHYSIOCARE",
+      "terms": "Valid for first-time patients booking a paid home physiotherapy session during the offer period (Dec 18–31, 2026). Regular consultation and home visit charges apply. Includes one brief WhatsApp follow-up within 7 days. Subject to service area availability.",
+      "searchUrl": "https://local.google.com/place?id=12519102645128265471&use=posts&lpsid=CAIQACoeChxtb3BfaDpZY0hoeXlTRnBNRXYxbkRLZV9Od3lR",
+      "whatsappText": "Hello Dr. Purab Sinha, I would like to book a home physiotherapy session in Patna and claim the complimentary recovery kit using coupon PHYSIOCARE.\n\nPatient Name: \nArea / Locality: \nMain Pain / Problem: "
+    },
+    {
+      "id": "post-services-list-dec17",
+      "type": "STANDARD",
+      "date": "2026-12-17T21:06:47Z",
+      "displayDate": "December 17, 2026",
+      "title": "Home Visit Physiotherapist in Patna, Bihar",
+      "summary": "Looking for personalized physiotherapy treatment at home?\n\nServices available for:\n• Lower Back Pain & Sciatica\n• Cervical Pain & Frozen Shoulder\n• Knee Pain & Arthritis\n• Sports Injury Rehabilitation\n• Post-Surgical Rehabilitation\n• Elderly Mobility & Balance Training\n\nHome visit appointments in Digha, Danapur, Nasriganj, Dhanaut, Jamsaut, Ashopur and Rajeev Nagar.\n\nDr. Purab Sinha | Physiotherapist\nPersonalized Assessment. Evidence-Based Rehabilitation.",
+      "image": "https://lh3.googleusercontent.com/p/AF1QipM2bdtBOSY-0M7KRlDbHZ6D6xO_TQIspTRSdcZe",
+      "ctaLabel": "Book Home Visit",
+      "badge": "Service Update",
+      "searchUrl": "https://local.google.com/place?id=12519102645128265471&use=posts&lpsid=CAIQACoeChxtc3BfaDp2Yl9vek9wQUhVRllPX0NQYUhIZXp3",
+      "whatsappText": "Hello Dr. Purab Sinha, I would like to book a home physiotherapy appointment in Patna."
+    }
+  ],
+  "services": [
+    {
+      "name": "Home Visit Physiotherapist",
+      "category": "Assessment & Core",
+      "description": "One-on-one home visit physiotherapist in Patna and Danapur. Clinical evaluation, manual therapy, and personalized exercise programs for pain relief and mobility recovery at home."
+    },
+    {
+      "name": "Physiotherapy Assessment",
+      "category": "Assessment & Core",
+      "description": "Detailed physiotherapy assessment at home in Patna and Danapur covering posture, joint range of motion, muscle strength, and movement screening to create a targeted recovery plan."
+    },
+    {
+      "name": "Home Visit Physiotherapy in Patna",
+      "category": "Assessment & Core",
+      "description": "Certified BPT home visit physiotherapist in Patna, Digha, Danapur, and Rajeev Nagar. One-on-one clinical assessment and personalized exercise therapy for back, knee, neck pain, and post-surgery recovery at home."
+    },
+    {
+      "name": "Physiotherapy at Home",
+      "category": "Assessment & Core",
+      "description": "Convenient physiotherapy at home across Danapur, Nasriganj, Mithila Colony, and Shahpur. Individualized pain relief, joint mobility, and functional rehabilitation without clinic travel."
+    },
+    {
+      "name": "Home Physiotherapy Assessment",
+      "category": "Assessment & Core",
+      "description": "Comprehensive home physiotherapy assessment in Patna and Danapur. Detailed posture, joint range, muscle strength, and movement screening to build a targeted, root-cause recovery plan."
+    },
+    {
+      "name": "Musculoskeletal Physiotherapy",
+      "category": "Back & Spine",
+      "description": "Evidence-based musculoskeletal physiotherapy at home in Patna and Danapur for back, neck, shoulder, knee, and joint pain, stiffness, muscle imbalances, and posture correction."
+    },
+    {
+      "name": "Back Pain Physiotherapy",
+      "category": "Back & Spine",
+      "description": "Home visit physiotherapy for lower back pain, lumbar stiffness and movement difficulties in Digha, Danapur and Patna. Individualized assessment and rehabilitation."
+    },
+    {
+      "name": "Slip Disc Rehabilitation",
+      "category": "Back & Spine",
+      "description": "Non-surgical slip disc physiotherapy at home in Patna and Danapur. Clinical spinal assessment, pain-modulating exercises, and progressive core stabilization to reduce lumbar disc pressure safely."
+    },
+    {
+      "name": "Sciatica Physiotherapy",
+      "category": "Back & Spine",
+      "description": "Specialized sciatica pain physiotherapy at home in Digha, Danapur, and Patna. Focused nerve mobility, lumbar decompression exercises, and posture correction to ease radiating leg pain and numbness."
+    },
+    {
+      "name": "Cervical Pain Physiotherapy",
+      "category": "Back & Spine",
+      "description": "Targeted cervical spondylosis and neck pain physiotherapy at home in Patna, Digha, and Rajeev Nagar. Relieves neck stiffness, radiating arm pain, and posture strain through safe mobility and strengthening."
+    },
+    {
+      "name": "Office and Desk Job Pain Rehabilitation",
+      "category": "Back & Spine",
+      "description": "Home visit physiotherapy in Patna and Danapur for desk job neck pain, upper back stiffness, and lower back strain. Combines targeted mobility exercises with practical workstation fixes."
+    },
+    {
+      "name": "Posture and Ergonomic Assessment",
+      "category": "Back & Spine",
+      "description": "Detailed posture and ergonomic assessment at home in Patna, Rajeev Nagar, and Danapur. Identifies spinal misalignment and daily movement habits causing chronic neck, shoulder, or back pain."
+    },
+    {
+      "name": "Knee Pain Physiotherapy",
+      "category": "Knee & Joints",
+      "description": "Home physiotherapy for knee pain, knee arthritis, joint stiffness and mobility limitations in Patna, Digha and Rajeev Nagar."
+    },
+    {
+      "name": "Arthritis Treatment",
+      "category": "Knee & Joints",
+      "description": "Home physiotherapy for arthritis-related joint pain, stiffness and movement limitations in Patna. Personalized exercise therapy and functional rehabilitation."
+    },
+    {
+      "name": "Shoulder Pain Physiotherapy",
+      "category": "Knee & Joints",
+      "description": "Home physiotherapy for shoulder pain, frozen shoulder and restricted shoulder movement in Patna and nearby areas."
+    },
+    {
+      "name": "Frozen Shoulder Rehabilitation",
+      "category": "Knee & Joints",
+      "description": "Home visit frozen shoulder treatment in Patna, Rajeev Nagar, and Danapur. Gradual joint mobilization, pain-free stretching, and rotator cuff strengthening to restore full overhead arm movement."
+    },
+    {
+      "name": "Hip Pain Physiotherapy",
+      "category": "Knee & Joints",
+      "description": "Individualized home physiotherapy for hip pain, joint stiffness and walking difficulties in Patna and Danapur."
+    },
+    {
+      "name": "Foot and Ankle Pain",
+      "category": "Knee & Joints",
+      "description": "Home physiotherapy for ankle sprain, heel pain, foot pain and restricted ankle mobility in Patna, Bihar."
+    },
+    {
+      "name": "Plantar Fasciitis Physiotherapy",
+      "category": "Knee & Joints",
+      "description": "Effective plantar fasciitis and morning heel pain physiotherapy at home in Patna and Danapur. Includes foot arch strengthening, calf mobility, load management, and footwear guidance for lasting relief."
+    },
+    {
+      "name": "Sports Injury Rehabilitation",
+      "category": "Post-Surgery & Sports",
+      "description": "Structured sports injury rehabilitation at home in Patna and Danapur for sprains, ligament injuries, muscle strains, and safe return-to-sport conditioning."
+    },
+    {
+      "name": "Sports Injury Physiotherapy",
+      "category": "Post-Surgery & Sports",
+      "description": "Active sports injury physiotherapy at home in Patna and Danapur for sprains, ligament tears, muscle strains, and athletic recovery. Biomechanics-focused rehab to return safely to sport."
+    },
+    {
+      "name": "Post-Surgical Rehabilitation",
+      "category": "Post-Surgery & Sports",
+      "description": "Home visit physiotherapy after orthopedic surgery in Patna, based on individual assessment and surgical recommendations."
+    },
+    {
+      "name": "Total Knee Replacement Rehabilitation",
+      "category": "Post-Surgery & Sports",
+      "description": "Structured total knee replacement (TKR) physiotherapy at home in Patna, Rajeev Nagar, and Mithila Colony. Progressive knee bending, quadriceps strengthening, and safe walking recovery after surgery."
+    },
+    {
+      "name": "ACL Injury Rehabilitation",
+      "category": "Post-Surgery & Sports",
+      "description": "Phase-wise ACL injury and post-ACL reconstruction physiotherapy at home in Patna and Danapur. Focuses on swelling control, knee stability, strength rebuilding, and safe return to active movement."
+    },
+    {
+      "name": "Post Fracture Rehabilitation",
+      "category": "Post-Surgery & Sports",
+      "description": "Post-fracture stiffness physiotherapy at home in Digha, Nasriganj, Dhanaut, and Patna. Safe joint mobilization, muscle rebuilding, and weight-bearing training after plaster or orthopedic surgery."
+    },
+    {
+      "name": "Stroke Rehabilitation at Home",
+      "category": "Neuro & Elderly",
+      "description": "Dedicated stroke and paralysis rehabilitation at home in Patna, Danapur, and Digha. Task-specific movement retraining, gait training, spasticity management, and balance exercises for long-term recovery."
+    },
+    {
+      "name": "Neurological Physiotherapy",
+      "category": "Neuro & Elderly",
+      "description": "Evidence-based neurological physiotherapy at home in Patna and Danapur for stroke, paralysis, nerve injury, and balance disorders. Personalized neuro-rehab to restore walking, coordination, and daily independence."
+    },
+    {
+      "name": "Geriatric Physiotherapy",
+      "category": "Neuro & Elderly",
+      "description": "Home visit physiotherapy for elderly patients in Patna, including mobility training, muscle strengthening, balance and functional rehabilitation."
+    },
+    {
+      "name": "Balance Exercise Therapy",
+      "category": "Neuro & Elderly",
+      "description": "Personalized balance training, fall prevention and mobility exercises at home for adults and elderly patients in Patna."
+    },
+    {
+      "name": "Gait Training and Fall Prevention",
+      "category": "Neuro & Elderly",
+      "description": "Specialized elderly gait training and fall prevention physiotherapy at home in Patna, Digha, Shahpur, and Danapur. Improves walking confidence, leg strength, and balance inside your own home."
+    },
+    {
+      "name": "Physical Therapy",
+      "category": "Assessment & Core",
+      "description": "Personalized physical therapy at home in Patna, including movement assessment, exercise therapy and functional rehabilitation."
+    },
+    {
+      "name": "Therapeutic Exercise",
+      "category": "Assessment & Core",
+      "description": "Individualized therapeutic exercise programs for muscle strengthening, flexibility, mobility and functional recovery at home in Patna."
+    },
+    {
+      "name": "Muscle Strengthening and Mobility Training",
+      "category": "Assessment & Core",
+      "description": "Personalized muscle strengthening and joint mobility training at home in Patna, Ashopur, Mustafapur, and Jamsaut. Ideal for weakness, winter stiffness, and building pain-free daily strength."
+    },
+    {
+      "name": "Pelvic Floor Physiotherapy",
+      "category": "Neuro & Elderly",
+      "description": "Discreet, evidence-based pelvic floor physiotherapy at home in Patna and Danapur. Assessment-led pelvic stability, core coordination, and targeted muscle retraining for weakness or tightness."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What should I include in my enquiry?",
+      "a": "Share the patient's name, age, locality in Patna or Danapur, main pain or surgical history, and your preferred day/time slot. This helps Dr. Purab Sinha prepare the right assessment plan before visiting."
+    },
+    {
+      "q": "What are the opening hours?",
+      "a": "Home visit appointments are available Monday to Saturday from 9:00 AM to 8:00 PM (Sunday closed). Same-day slots depend on locality and schedule availability."
+    },
+    {
+      "q": "Which areas in Patna & Danapur do you cover?",
+      "a": "Home visits cover Digha, Danapur, Rajeev Nagar, Nasriganj, Mithila Colony, Shahpur, Dhanaut, Ashopur, Mustafapur, Jamsaut, Boring Road, Patliputra, Gola Road, Raja Bazar, Gandhi Maidan, Kankarbagh, and nearby areas."
+    },
+    {
+      "q": "What happens during the first home visit?",
+      "a": "Every session starts with a detailed clinical assessment—checking posture, joint range of motion, muscle strength, and movement triggers—followed by guided manual therapy or personalized exercise therapy you can safely practice at home."
+    },
+    {
+      "q": "How do I pay for sessions?",
+      "a": "UPI / Google Pay, digital transfers, and cash payments are accepted after your session. Regular assessment and home visit charges are shared upfront on WhatsApp or call before confirmation."
+    }
+  ]
+}
